@@ -19,6 +19,7 @@
 | [Agent Skills (OpenAI)](https://github.com/openai/skills) | OpenAI's official skills catalog for Codex — defines reusable, composable capabilities that coding agents can install and execute across different development workflows. |
 | [agent-relay](https://github.com/AgentWorkforce/relay) | A relay server that allows AI agents to securely delegate tasks to external workers — decouples agent intent from execution and enables scalable async agent pipelines. |
 | [agent-zero](https://github.com/agent0ai/agent-zero) | A fully autonomous, self-evolving AI agent framework that can write its own tools, spawn sub-agents, and learn from past interactions — your AI that gets smarter over time. |
+| [openclaw 🦞](https://github.com/openclaw/openclaw) | A self-hosted personal AI assistant that runs on any OS and connects to WhatsApp, Telegram, iMessage, Slack, Discord, and more — with a skills registry, agent-to-agent sessions, and a remote gateway so your AI is always reachable. |
 
 ---
 
@@ -61,7 +62,6 @@
 |------|-------------|
 | [FCaptcha](https://github.com/WebDecoy/FCaptcha) | A free, self-hostable CAPTCHA alternative — protect your forms from bots without sending your users' data to Google or any third party. |
 | [System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) | A collection of leaked and reverse-engineered system prompts from popular AI products — invaluable for understanding how the best AI products are actually instructed. |
-| [openclaw](https://github.com/openclaw/openclaw) | Open-source implementation and tooling for exploring AI system boundaries — useful for red-teaming, prompt analysis, and understanding AI model behaviors. |
 
 ---
 
