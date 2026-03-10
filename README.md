@@ -102,10 +102,38 @@
 
 ---
 
+## ⭐ From My GitHub Stars
+
+### 🧠 AI Skills & Agent Tools
+
+| Repo | Description |
+|------|-------------|
+| [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 1,234+ battle-tested agentic skills for Claude Code, Gemini CLI, Cursor, and Copilot — one install and your AI coding agent gets a superpower upgrade across every workflow. |
+| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs' official skill library for the Stitch AI agent — plugin-style capabilities (React components, shadcn/ui, Remotion, and more) that slot into Stitch with zero config. |
+| [notebooklm-mcp-cli](https://github.com/jacob-bd/notebooklm-mcp-cli) | A CLI and MCP server for Google NotebookLM — control your notebooks from the terminal or wire them directly into AI agents for source-grounded, citation-backed answers. |
+
+### 🛠️ macOS & Dev Utilities
+
+| Repo | Description |
+|------|-------------|
+| [CodexBar](https://github.com/steipete/CodexBar) | A macOS menu-bar app that shows your real-time OpenAI Codex and Claude Code token usage — know exactly how many tokens you're burning without ever opening a browser. |
+
+### 🔐 Security & OSINT
+
+| Repo | Description |
+|------|-------------|
+| [awesome-osint](https://github.com/jivoi/awesome-osint) | The most comprehensive curated list of OSINT tools and resources on the internet — intelligence gathering, social media analysis, dark web research, and everything in between. |
+| [tweets_analyzer](https://github.com/x0rz/tweets_analyzer) | A Python scraper that maps out Twitter/X account behavior — visualize posting hours, activity patterns, and metadata to build a full behavioral profile of any public account. |
+| [xss_payloads](https://github.com/nettitude/xss_payloads) | A deep library of XSS payloads and exploitation techniques from Nettitude's red team — useful for security researchers and pentesters who need to go beyond the basics. |
+| [hedgehog-tools](https://github.com/struppigel/hedgehog-tools) | A toolkit of Python scripts for malware analysis, deobfuscation, and configuration extraction — purpose-built for reverse engineers who need surgical precision on suspicious binaries. |
+| [InfoSec-Black-Friday](https://github.com/0x90n/InfoSec-Black-Friday) | A community-maintained list of every Black Friday deal on InfoSec tools, training, and software — never pay full price for your security stack again. |
+
+---
+
 ## 📖 Bonus Reading
 
 - [Google Workspace CLI for AI Agents](https://medium.com/coding-nexus/google-just-shipped-a-cli-for-all-of-google-workspace-and-it-works-with-ai-agents-too-204fe2bbd2f6) — Google shipped a CLI for all of Google Workspace that plugs directly into AI agents.
 
 ---
 
-*Updated: March 2026 · Curated from YouTube dev videos*
+*Updated: March 2026 · Curated from YouTube dev videos & GitHub stars*
