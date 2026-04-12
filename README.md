@@ -20,6 +20,7 @@
 | [agent-relay](https://github.com/AgentWorkforce/relay) | A relay server that allows AI agents to securely delegate tasks to external workers — decouples agent intent from execution and enables scalable async agent pipelines. |
 | [agent-zero](https://github.com/agent0ai/agent-zero) | A fully autonomous, self-evolving AI agent framework that can write its own tools, spawn sub-agents, and learn from past interactions — your AI that gets smarter over time. |
 | [openclaw 🦞](https://github.com/openclaw/openclaw) | A self-hosted personal AI assistant that runs on any OS and connects to WhatsApp, Telegram, iMessage, Slack, Discord, and more — with a skills registry, agent-to-agent sessions, and a remote gateway so your AI is always reachable. |
+| [Rowboat](https://github.com/rowboatlabs/rowboat) | An open-source evaluation framework for AI agents to easily build, run, and track agentic evaluations. |
 
 ---
 
