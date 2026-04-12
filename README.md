@@ -117,6 +117,7 @@
 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs' official skill library for the Stitch AI agent — plugin-style capabilities (React components, shadcn/ui, Remotion, and more) that slot into Stitch with zero config. |
 | [notebooklm-mcp-cli](https://github.com/jacob-bd/notebooklm-mcp-cli) | A CLI and MCP server for Google NotebookLM — control your notebooks from the terminal or wire them directly into AI agents for source-grounded, citation-backed answers. |
 | [caveman](https://github.com/JuliusBrussee/caveman) | 🪨 why use many token when few token do trick — a skill that cuts 65% of tokens by making your AI agent talk like a caveman. |
+| [badclaude](https://github.com/GitFrog1111/badclaude) | A utility script for Claude Code that "whips" your agent into shape when it starts running too slow. |
 
 ### 🛠️ macOS & Dev Utilities
 
