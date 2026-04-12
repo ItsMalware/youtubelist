@@ -124,6 +124,7 @@
 | Repo | Description |
 |------|-------------|
 | [CodexBar](https://github.com/steipete/CodexBar) | A macOS menu-bar app that shows your real-time OpenAI Codex and Claude Code token usage — know exactly how many tokens you're burning without ever opening a browser. |
+| [CodeIsland](https://github.com/wxtsky/CodeIsland) | Real-time AI coding agent status panel for the macOS Dynamic Island (Notch) — keep an eye on your agent's state right at the top of your screen. |
 
 ### 🔐 Security & OSINT
 
