@@ -21,6 +21,8 @@
 | [agent-zero](https://github.com/agent0ai/agent-zero) | A fully autonomous, self-evolving AI agent framework that can write its own tools, spawn sub-agents, and learn from past interactions — your AI that gets smarter over time. |
 | [openclaw 🦞](https://github.com/openclaw/openclaw) | A self-hosted personal AI assistant that runs on any OS and connects to WhatsApp, Telegram, iMessage, Slack, Discord, and more — with a skills registry, agent-to-agent sessions, and a remote gateway so your AI is always reachable. |
 | [Rowboat](https://github.com/rowboatlabs/rowboat) | An open-source evaluation framework for AI agents to easily build, run, and track agentic evaluations. |
+| [deer-flow](https://github.com/bytedance/deer-flow) | An open-source long-horizon SuperAgent harness that researches, codes, and creates, utilizing sandboxes, memoryProvider, tools and subagents. |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents — giving agents a terminal-friendly headless web interface to browse and scrape. |
 
 ---
 
@@ -40,6 +42,8 @@
 | [portless](https://github.com/vercel-labs/portless) | Vercel Labs zero-config tool that eliminates the "what port is this running on?" problem — automatically assigns, tracks, and routes local services without any setup. |
 | [finicky](https://github.com/johnste/finicky) | A macOS utility that lets you define rules for which browser (or browser profile) opens any given URL — route work links to Chrome, personal links to Safari, all automatically. |
 | [OliveTin](https://github.com/OliveTin/OliveTin) | A simple, secure web interface that turns your shell commands into one-click buttons — share dangerous or complex CLI actions with your team via a clean browser UI. |
+| [Locker](https://github.com/zmeyer44/Locker) | Open-source file storage and knowledge platform. A self-hostable alternative to Dropbox and Google Drive with an AI-powered knowledge base. |
+| [qmd](https://github.com/tobi/qmd) | A mini CLI search engine for your docs, knowledge bases, and meeting notes tracking SOTA vector-search approaches locally. |
 
 ---
 
@@ -112,6 +116,7 @@
 | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 1,234+ battle-tested agentic skills for Claude Code, Gemini CLI, Cursor, and Copilot — one install and your AI coding agent gets a superpower upgrade across every workflow. |
 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs' official skill library for the Stitch AI agent — plugin-style capabilities (React components, shadcn/ui, Remotion, and more) that slot into Stitch with zero config. |
 | [notebooklm-mcp-cli](https://github.com/jacob-bd/notebooklm-mcp-cli) | A CLI and MCP server for Google NotebookLM — control your notebooks from the terminal or wire them directly into AI agents for source-grounded, citation-backed answers. |
+| [caveman](https://github.com/JuliusBrussee/caveman) | 🪨 why use many token when few token do trick — a skill that cuts 65% of tokens by making your AI agent talk like a caveman. |
 
 ### 🛠️ macOS & Dev Utilities
 
