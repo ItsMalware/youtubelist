@@ -145,3 +145,16 @@
 ---
 
 *Updated: March 2026 · Curated from YouTube dev videos & GitHub stars*
+
+---
+
+## Contributing
+
+Spotted a repo in a video that belongs here? Open a PR or an issue with the
+repo link and a one-line description of what it does. Entries are grouped by
+what the tool is *for*, not by language.
+
+## License
+
+[CC0 1.0 Universal](LICENSE) — public domain. Copy this list, fork it, embed
+it, no attribution needed.
